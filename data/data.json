@@ -1,208 +1,193 @@
 {
-     "home": {
-        "name": "Vinay Surisetty",
-        "title": "MERN Stack Web Developer",
-        "desc": "I am a MERN Stack Web Developer with 2 years of hands-on experience building responsive, user-centric applications. I specialize in creating modern front-end interfaces, secure back-end systems, and scalable full-stack solutions. Passionate about delivering clean code, seamless user experiences, and impactful digital products."
-        },
-
-        "about": {
-        "aboutme1": "I’m Vinay, a dedicated MERN Stack Developer with strong experience in building fast, responsive, and dynamic web applications using React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, and modern tooling. I have successfully developed scalable RESTful APIs, optimized database structures, integrated authentication systems, and deployed production-ready applications on platforms like Vercel and Render.",
-        
-        "aboutme2": "Beyond full-stack development, I am exploring cloud technologies (AWS) and diving deeper into Web3 and blockchain development to expand my technical horizons. I enjoy solving real-world problems, contributing to impactful projects—including social service initiatives—and continuously improving my craft to deliver reliable, high-quality solutions.",
-        
-        "profile": "/assets/About/profile.jpg"
-        },
-    "skills" : [
-        {
-            "name" : "HTML",
-            "image" :"/assets/skills/html.png"
-        },
-        {
-            "name" : "CSS",
-            "image" :"/assets/skills/css.png"
-        },
-        {
-            "name" : "SASS",
-            "image" :"/assets/skills/sass.png"
-        },
-        {
-            "name" : "Tailwind",
-            "image" :"/assets/skills/tailwind.png"
-        },
-        {
-            "name" : "Material-UI",
-            "image" :"/assets/skills/mui.png"
-        },
-        {
-            "name" : "Javascript",
-            "image" :"/assets/skills/javascript.png"
-        },
-        {
-            "name" : "ReactJs",
-            "image" :"/assets/skills/react.png"
-        },
-        {
-            "name" : "Redux",
-            "image" :"/assets/skills/Redux.png"
-        },
-        {
-            "name" : "NextJs",
-            "image" :"/assets/skills/nextjs.png"
-        },
-        {
-            "name" : "NodeJs",
-            "image" :"/assets/skills/node.png"
-        },
-        {
-            "name" : "Express",
-            "image" :"/assets/skills/express.png"
-        },
-        {
-            "name" : "Mongodb",
-            "image" :"/assets/skills/mongo.png"
-        },
-        {
-            "name" : "MY-SQL",
-            "image" :"/assets/skills/mysql.png"
-        },
-        {
-            "name" : "Git",
-            "image" :"/assets/skills/git.png"
-        },
-        {
-            "name" : "GitHub",
-            "image" :"/assets/skills/github1.png"
-        },
-        {
-            "name" : "Wix",
-            "image" :"/assets/skills/wix.png"
-        }
-    ],
-   "projects": [
-    {
-        "id": "1",
-        "name": "TaskFlow",
-        "title": "MERN Stack",
-        "image": "/assets/projects/taskflow.png",
-        "stack": "ReactJs/ReduxToolkit/TailwindCSS",
-        "url": "/project/1",
-        "demo": "https://lnkd.in/g--ZK7NE",
-        "desc": "I developed TaskFlow, a full-stack task management and productivity application built using the MERN stack. The application allows users to create, update, and manage tasks while also providing detailed productivity analytics to help users understand their work patterns. Features include completion heatmaps, weekly productivity charts, category-wise task breakdown, and streak tracking for monitoring consistency. The frontend is built with React.js, Redux Toolkit, and Tailwind CSS, delivering a fully responsive experience across mobile, tablet, and desktop devices. Optimistic UI updates with automatic rollback handling improve the user experience and application responsiveness. Interactive analytics dashboards are implemented using Recharts for data visualization. The backend is developed using Node.js, Express.js, and MongoDB, with secure authentication powered by Clerk. Additional production-level backend optimizations include rate limiting, Helmet security headers, CORS protection, and compound MongoDB indexing for efficient query performance. The frontend is deployed on Vercel and the backend on Render.",
-        "githubLink": "https://github.com/0xv1n4y",
-        "technologies": [
-            "ReactJs",
-            "ReduxToolkit",
-            "TailwindCSS",
-            "NodeJs",
-            "ExpressJs",
-            "MongoDB",
-            "Clerk",
-            "Recharts",
-            "JWT",
-            "RESTAPI"
-        ]
-    },
-    {
-        "id": "2",
-        "name": "Chat-Application",
-        "title": "React JS",
-        "image": "/assets/projects/chat.png",
-        "stack": "ReactJs/SASS",
-        "url": "/project/2",
-        "demo": "https://chat-client-orcin.vercel.app/auth",
-        "desc": "I developed a Real-Time Chat Application using the MERN stack, designed for seamless communication across devices, similar to modern messaging platforms like WhatsApp. The app features real-time one-on-one and group chat functionality, powered by Socket.io for instant messaging and updates. Users can create groups, manage participants, and group admins have control over group settings. The frontend is built with React.js and styled using SCSS for a fully responsive, modern design across mobile, tablet, and desktop. To enhance performance, lazy loading is implemented to load chat messages only when needed, improving app speed and responsiveness. The backend, powered by Node.js and Express.js, handles APIs and real-time communication, while MongoDB stores user data and chat histories. The application also incorporates JWT-based authentication for secure login and session management. Additional features include a typing indicator and optimization for smooth performance on all devices.",
-        "githubLink": "https://github.com/0xv1n4y/Realtime-Chat-Application",
-        "technologies": [
-            "ReactJs",
-            "SCSS",
-            "NodeJs",
-            "ExpressJs",
-            "MongoDB",
-            "WebSockets",
-            "JWT"
-        ]
-    },
-    {
-        "id": "3",
-        "name": "Ecommers-Application",
-        "title": "React JS",
-        "stack": "ReactJs/CSS",
-        "image": "/assets/projects/ecommers.png",
-        "url": "/project/3",
-        "demo": "",
-        "desc": "I developed an e-commerce application focused on clothing, with a fully designed user interface. The frontend is built using React.js, styled with CSS and Material-UI to ensure a modern, responsive layout across devices. The project includes multiple pages designed for smooth navigation, allowing users to browse and interact with clothing items effortlessly. This UI-focused project emphasizes a clean and intuitive design, offering a great user experience for exploring the clothing products.",
-        "githubLink": "https://github.com/0xv1n4y/dcCompars",
-        "technologies": [
-            "ReactJs",
-            "CSS",
-            "MaterialUI"
-        ]
-    },
-    {
-        "id": "4",
-        "name": "HTML Text Editor",
-        "title": "React JS",
-        "stack": "ReactJs/SASS",
-        "image": "/assets/projects/TextEditor.png",
-        "url": "/project/4",
-        "demo": "https://html-texteditor-mu.vercel.app/",
-        "desc": "I recently developed a Live HTML Message Editor using React and React-Quill, designed to make message formatting intuitive and user-friendly. The editor includes features such as bold text, color customization, and text highlighting, enabling users to easily format their messages. As users type, the editor dynamically generates the corresponding HTML and displays it instantly in a live preview pane, allowing them to see the formatted output in real-time.",
-        "githubLink": "https://github.com/0xv1n4y/HTML-Texteditor",
-        "technologies": [
-            "ReactJs",
-            "SASS",
-            "JavaScript",
-            "MaterialUI"
-        ]
-    },
-    {
-        "id": "5",
-        "name": "Crypto-Tracker",
-        "title": "React JS",
-        "stack": "ReactJs",
-        "image": "/assets/projects/crypto-world.png",
-        "url": "/project/5",
-        "demo": "https://0xv1n4y.github.io/crypto-world/",
-        "desc": "This web application fetches live cryptocurrency prices in both rupees and US dollars using the CoinGecko API. It displays real-time data, including rank, profit and loss, and integrates Chart.js for graphical representation. User authentication is implemented using Firebase, providing a secure and personalized experience.",
-        "githubLink": "https://github.com/0xv1n4y/crypto-world",
-        "technologies": [
-            "ReactJs",
-            "Firebase",
-            "JWT"
-        ]
-    },{
-    "id": "6",
-    "name": "Clinical-Trial-Application-Management-System",
-    "title": "MERN Stack",
-    "image": "/assets/projects/clinical-trial.png",
-    "stack": "ReactJs/Mantine/NodeJs",
-    "url": "/project/6",
-    "demo": "https://clinicial-trails-client.vercel.app/",
-    "desc": "I developed a Clinical Trial Application Management System as a self-learning full-stack project focused on managing regulatory and academic clinical trial applications. The system allows users to submit, edit, delete, view, and download clinical trial applications efficiently. Large application forms are divided into multiple sub-forms for better usability, then combined on the client side and stored across multiple database tables for structured data management. The frontend is built using React.js with Mantine UI components, featuring smooth drawer-based navigation for switching between form sections and Mantine Table for displaying and managing application records. The backend is powered by Node.js and Express.js, providing RESTful APIs for complete CRUD operations and dynamic PDF generation for downloading submitted applications. This project helped me strengthen my skills in frontend UI/UX design, backend API architecture, structured database handling, and real-world healthcare workflow simulation.",
-    "githubLink": "https://github.com/0xv1n4y/Clinicial-Trails-Client",
-    "technologies": [
-        "ReactJs",
-        "MantineUI",
-        "NodeJs",
-        "ExpressJs",
-        "MongoDB",
-        "RESTAPI",
-        "PDFGeneration",
-        "JavaScript"
+  "home": {
+    "name": "Vinay Surisetty",
+    "role": "Full Stack Developer",
+    "stack": "MERN · PostgreSQL · REST APIs",
+    "years": "3+ years",
+    "location": "Hyderabad, India",
+    "headline": "I find problems in the field and build the software that fixes them.",
+    "intro": "Full stack developer with 3+ years of experience building and shipping MERN applications end to end. Sole developer at Swashodhan Trust, where I conceived two products now in pilot across 590 rural classrooms.",
+    "openTo": "Open to full-stack and MERN roles in Hyderabad, Bengaluru, Chennai or remote."
+  },
+  "about": {
+    "profile": "/assets/About/profile.jpg",
+    "paragraphs": [
+      "I work best close to the problem. At Swashodhan Trust I'm the only developer, so I talk to the people running the programmes, decide what to build, and take it from requirements through design, code, testing and deployment.",
+      "Before that, at Snowa Technologies, I built a complete full-stack dashboard: React and Redux pages, Node.js and Express APIs, and the MongoDB data behind them.",
+      "I use AI coding tools (Claude Code, ChatGPT/Codex) to move faster, and I stay responsible for the requirements, every review, and testing on real devices before anything ships."
     ]
-    }
-],
-    "contact":{
-        "name":"Vinay Surisetty",
-        "title":"MERN Stack Web Developer",
-        "desc":"I am available for freelance or full-time positions. Contact me, and let's talk!",
-        "image":"/assets/contact/contact.jpg"
+  },
+  "experience": [
+    {
+      "role": "Full Stack Developer",
+      "company": "Swashodhan Trust",
+      "place": "Hyderabad · Full-time",
+      "period": "May 2025 – Present",
+      "points": [
+        "Sole developer for the Trust's rural education and healthcare programmes.",
+        "Conceived and built VTMS, a MERN platform matching volunteer teachers worldwide with 590 rural classrooms.",
+        "Conceived and led Digital Classroom Utilization Monitoring from idea to online pilot in 4 weeks.",
+        "Working on the Trust's own EMR system; earlier made minor OpenEMR customisations for telemedicine workflows.",
+        "Built the Trust's website (swashodhan.ngo) with Wix Studio and Velo JavaScript."
+      ]
     },
-    "links" : {
-        "linkedin" : "https://www.linkedin.com/in/vinaysurisetty/",
-        "github" : "https://github.com/0xv1n4y/vinay",
-        "mail" : "vinaysurisetty02@gmail.com",
-        "phone" : "+916301355109"
+    {
+      "role": "MERN Stack Web Developer",
+      "company": "Snowa Technologies Pvt. Ltd.",
+      "place": "Hyderabad · Full-time",
+      "period": "Jul 2023 – Feb 2025",
+      "points": [
+        "Developed a complete full-stack dashboard application, from UI design to APIs and database.",
+        "Built 20+ responsive dashboard pages with React.js, Redux and Material-UI.",
+        "Built and maintained 15+ REST API endpoints in Node.js and Express with validation and error handling.",
+        "Owned MongoDB schema design, aggregation pipelines and indexes for dashboard queries."
+      ]
     }
+  ],
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA), Online",
+      "school": "Andhra University",
+      "period": "2026 – 2028 (expected)",
+      "note": "Pursuing alongside full-time work"
+    },
+    {
+      "degree": "B.Sc. (Mathematics, Physics, Chemistry)",
+      "school": "MVR Degree College, Andhra University",
+      "period": "2019 – 2022",
+      "note": "CGPA 7.85 / 10"
+    }
+  ],
+  "certifications": [
+    "LinkedIn Skill Assessment: React.js (Passed)",
+    "AI Prompt Engineering · Freedom With AI",
+    "Advanced SQL · Great Learning",
+    "JavaScript · Codekaro"
+  ],
+  "skills": [
+    { "group": "Frontend", "items": ["React.js", "Redux Toolkit", "Next.js", "JavaScript (ES6+)", "TypeScript", "Tailwind CSS", "Material-UI", "HTML5", "CSS3 / SASS", "Recharts", "Chart.js"] },
+    { "group": "Backend", "items": ["Node.js", "Express.js", "REST API design", "Socket.io", "JWT auth", "Role-based access (RBAC)", "Clerk", "Nodemailer"] },
+    { "group": "Data", "items": ["MongoDB", "Mongoose", "Aggregation & indexing", "PostgreSQL", "MySQL"] },
+    { "group": "Cloud & tools", "items": ["Google Cloud Platform", "Vercel", "Render", "Neon", "Cloudinary", "Firebase", "Git & GitHub", "Claude Code", "ChatGPT / Codex"] }
+  ],
+  "caseStudies": [
+    {
+      "id": "vtms",
+      "name": "VTMS: Virtual Teachers Management System",
+      "short": "VTMS",
+      "status": "My idea · Piloting December 2026",
+      "org": "Swashodhan Trust · Teach from World programme",
+      "problem": "Rural schools in Telangana have 590 smart classrooms but not enough subject teachers. Volunteers abroad want to help, but everything ran on spreadsheets and phone calls, and classes were missed because of time-zone mix-ups.",
+      "built": [
+        "Teacher, school and Trust admin dashboards",
+        "A matching engine that ranks teachers on a 100-point score by subject, language, time slot, day, class level and weekly capacity",
+        "Automatic time-zone handling: 9:30 pm in Los Angeles shows as 10:00 am the next morning in India",
+        "Email and in-app reminders 1 day and 1 hour before every class",
+        "Class check-ins, attendance and student feedback",
+        "Role-based access, encrypted settings and an audit log of every change"
+      ],
+      "result": "69 automated tests. Pilot starts December 2026.",
+      "stack": ["React 19", "Vite", "Tailwind CSS", "Node.js", "Express", "MongoDB Atlas", "Cloudinary", "Nodemailer", "Vercel", "Render"],
+      "visual": "vtms",
+      "gallery": [],
+      "source": "Private (organisation project)"
+    },
+    {
+      "id": "digital-classroom-monitoring",
+      "name": "Digital Classroom Utilization Monitoring",
+      "short": "Digital Classroom Monitoring",
+      "status": "My idea · Online pilot running",
+      "org": "Swashodhan Trust · 590 classrooms, 64 schools",
+      "problem": "The Trust had installed 590 digital classrooms but couldn't tell if they were used. Schools sent WhatsApp photos every day as proof, and a broken box or lost internet went unnoticed for weeks.",
+      "built": [
+        "An Android app on each classroom TV box that records time in approved learning apps, works offline, and uploads at noon and 6 pm. No camera, mic or student data",
+        "A Node.js + PostgreSQL API that checks each device key and stores every record exactly once, even when uploads repeat",
+        "A Trust dashboard with calendars, targets, live online status, device pairing and replacement, and an activity log",
+        "One-click Excel reports with charts and written findings",
+        "Clear rules: 10 minutes counts as used, 120–180 minute targets, and missing data is never counted as zero"
+      ],
+      "result": "Idea to online pilot in 4 weeks. 12 tested releases, 80+ automated tests.",
+      "stack": ["Node.js", "PostgreSQL (Neon)", "Android (Kotlin)", "SQLite", "Render", "Excel reports", "Claude Code"],
+      "visual": "image",
+      "image": "/assets/projects/dcm-slide-6.png",
+      "gallery": ["/assets/projects/dcm-slide-11.png", "/assets/projects/dcm-slide-7.png"],
+      "source": "Private (organisation project)"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "name": "TaskFlow",
+      "summary": "Task manager with productivity analytics: heatmaps, weekly charts and streaks.",
+      "image": "/assets/projects/taskflow.png",
+      "url": "/project/1",
+      "demo": "https://task-flow-client-roan.vercel.app",
+      "desc": "A full-stack task management and productivity app. Users create and manage tasks and get analytics on their work patterns: completion heatmaps, weekly productivity charts, category breakdowns and streak tracking. The React and Redux Toolkit frontend uses optimistic updates with automatic rollback when an API call fails, and Recharts for the dashboards. The Node.js, Express and MongoDB backend uses Clerk authentication, rate limiting, Helmet security headers, CORS restrictions and compound indexes. Frontend on Vercel, backend on Render.",
+      "githubLink": "https://github.com/0xv1n4y",
+      "technologies": ["React.js", "Redux Toolkit", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Clerk", "Recharts"]
+    },
+    {
+      "id": "2",
+      "name": "Real-Time Chat",
+      "summary": "One-on-one and group messaging with typing indicators, built on Socket.io.",
+      "image": "/assets/projects/chat.png",
+      "url": "/project/2",
+      "demo": "https://chat-client-orcin.vercel.app/auth",
+      "desc": "A real-time chat app with one-on-one and group conversations. Group admins manage members and settings, and users see live typing indicators. Socket.io handles real-time events, Node.js and Express serve the APIs, and MongoDB stores users and chat history. JWT authentication secures sessions, and CORS is restricted to approved origins. The React frontend is styled with SCSS and works across mobile, tablet and desktop.",
+      "githubLink": "https://github.com/0xv1n4y/Realtime-Chat-Application",
+      "technologies": ["React.js", "Socket.io", "Node.js", "Express", "MongoDB", "JWT", "SCSS"]
+    },
+    {
+      "id": "6",
+      "name": "Clinical Trial Applications",
+      "summary": "Multi-step clinical trial applications with record management and PDF export.",
+      "image": "/assets/projects/clinical-trial.png",
+      "url": "/project/6",
+      "demo": "https://clinicial-trails-client.vercel.app/",
+      "desc": "A full-stack system for submitting and managing regulatory and academic clinical trial applications. Long forms are split into sub-forms with drawer navigation, combined on the client and stored across several tables. Users can submit, edit, delete, view and download applications as PDFs. Built with React and Mantine UI on the frontend, and Node.js and Express REST APIs on the backend.",
+      "githubLink": "https://github.com/0xv1n4y/Clinicial-Trails-Client",
+      "technologies": ["React.js", "Mantine UI", "Node.js", "Express", "MongoDB", "PDF generation"]
+    },
+    {
+      "id": "4",
+      "name": "HTML Text Editor",
+      "summary": "Rich-text editor that turns formatted messages into HTML with a live preview.",
+      "image": "/assets/projects/TextEditor.png",
+      "url": "/project/4",
+      "demo": "https://html-texteditor-mu.vercel.app/",
+      "desc": "A live HTML message editor built with React and React-Quill. Users format text with bold, colours and highlights, and the editor generates the matching HTML and shows it instantly in a live preview pane.",
+      "githubLink": "https://github.com/0xv1n4y/HTML-Texteditor",
+      "technologies": ["React.js", "React-Quill", "SASS", "Material-UI"]
+    },
+    {
+      "id": "5",
+      "name": "Crypto Tracker",
+      "summary": "Live cryptocurrency prices in rupees and dollars, with charts and sign-in.",
+      "image": "/assets/projects/crypto-world.png",
+      "url": "/project/5",
+      "demo": "https://0xv1n4y.github.io/crypto-world/",
+      "desc": "Fetches live cryptocurrency prices in rupees and US dollars from the CoinGecko API, showing rank and profit or loss, with Chart.js graphs. Firebase handles sign-in for a personalised experience.",
+      "githubLink": "https://github.com/0xv1n4y/crypto-world",
+      "technologies": ["React.js", "Chart.js", "Firebase", "CoinGecko API"]
+    },
+    {
+      "id": "3",
+      "name": "Clothing Storefront",
+      "summary": "Responsive e-commerce interface for browsing clothing products.",
+      "image": "/assets/projects/ecommers.png",
+      "url": "/project/3",
+      "demo": "",
+      "desc": "A UI-focused e-commerce storefront for clothing, built with React, CSS and Material-UI. Multiple pages let users browse and explore products with a clean, responsive layout.",
+      "githubLink": "https://github.com/0xv1n4y/dcCompars",
+      "technologies": ["React.js", "CSS", "Material-UI"]
+    }
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/vinaysurisetty/",
+    "github": "https://github.com/0xv1n4y",
+    "mail": "vinaysurisetty02@gmail.com",
+    "phone": "+916301355109",
+    "phoneLabel": "+91 63013 55109",
+    "resume": "/assets/vinay/resume.pdf"
   }
-  
+}
