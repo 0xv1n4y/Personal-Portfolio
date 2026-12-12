@@ -23,13 +23,13 @@ export default async function ProjectPage({ params }) {
     <Link className="detail-back" href="/#projects"><FiArrowLeft /> Back to projects</Link>
     <h1>{project.name}</h1>
     <p className="lede">{project.summary}</p>
-    <div className="detail-hero"><Image src={project.image} alt={`${project.name} interface`} fill priority sizes="(max-width: 1160px) 100vw, 1160px" /></div>
+    {project.image && <div className="detail-hero"><Image src={project.image} alt={`${project.name} interface`} fill priority sizes="(max-width: 1160px) 100vw, 1160px" /></div>}
     <div className="detail-body">
       <div>
         <p>{project.desc}</p>
         <div className="detail-actions">
           {project.demo && <a className="btn btn-marigold" href={project.demo} target="_blank" rel="noreferrer">Open live demo <FiArrowUpRight /></a>}
-          <a className="btn btn-ink" href={project.githubLink} target="_blank" rel="noreferrer"><FiGithub /> View code</a>
+          {project.githubLink && <a className="btn btn-ink" href={project.githubLink} target="_blank" rel="noreferrer"><FiGithub /> View code</a>}
         </div>
       </div>
       <aside className="detail-side"><h2>Technology used</h2><ul className="tags">{project.technologies.map((t) => <li key={t}>{t}</li>)}</ul></aside>

@@ -25,9 +25,9 @@
       "period": "May 2025 – Present",
       "points": [
         "Sole developer for the Trust's rural education and healthcare programmes.",
-        "Conceived and built VTMS, a MERN platform matching volunteer teachers worldwide with 590 rural classrooms.",
+        "Upgraded the Trust hospital's OpenEMR with 4 PHP add-on modules (visit steps, nurse forms, AI-drafted SOAP notes, clinic operations), no core changes, deployed on Google Cloud Platform.",
         "Conceived and led Digital Classroom Utilization Monitoring from idea to online pilot in 4 weeks.",
-        "Working on the Trust's own EMR system; earlier made minor OpenEMR customisations for telemedicine workflows.",
+        "Conceived and built VTMS, a MERN platform matching volunteer teachers worldwide with 590 rural classrooms.",
         "Built the Trust's website (swashodhan.ngo) with Wix Studio and Velo JavaScript."
       ]
     },
@@ -65,30 +65,86 @@
     "JavaScript · Codekaro"
   ],
   "skills": [
-    { "group": "Frontend", "items": ["React.js", "Redux Toolkit", "Next.js", "JavaScript (ES6+)", "TypeScript", "Tailwind CSS", "Material-UI", "HTML5", "CSS3 / SASS", "Recharts", "Chart.js"] },
-    { "group": "Backend", "items": ["Node.js", "Express.js", "REST API design", "Socket.io", "JWT auth", "Role-based access (RBAC)", "Clerk", "Nodemailer"] },
-    { "group": "Data", "items": ["MongoDB", "Mongoose", "Aggregation & indexing", "PostgreSQL", "MySQL"] },
-    { "group": "Cloud & tools", "items": ["Google Cloud Platform", "Vercel", "Render", "Neon", "Cloudinary", "Firebase", "Git & GitHub", "Claude Code", "ChatGPT / Codex"] }
+    {
+      "group": "Frontend",
+      "items": [
+        "React.js",
+        "Redux Toolkit",
+        "Next.js",
+        "JavaScript (ES6+)",
+        "TypeScript",
+        "Tailwind CSS",
+        "Material-UI",
+        "HTML5",
+        "CSS3 / SASS",
+        "Recharts",
+        "Chart.js"
+      ]
+    },
+    {
+      "group": "Backend",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "REST API design",
+        "Socket.io",
+        "JWT auth",
+        "Role-based access (RBAC)",
+        "Clerk",
+        "Nodemailer"
+      ]
+    },
+    {
+      "group": "Data",
+      "items": [
+        "MongoDB",
+        "Mongoose",
+        "Aggregation & indexing",
+        "PostgreSQL",
+        "MySQL"
+      ]
+    },
+    {
+      "group": "Cloud & tools",
+      "items": [
+        "Google Cloud Platform",
+        "Vercel",
+        "Render",
+        "Neon",
+        "Cloudinary",
+        "Firebase",
+        "Git & GitHub",
+        "Claude Code",
+        "ChatGPT / Codex"
+      ]
+    }
   ],
   "caseStudies": [
     {
-      "id": "vtms",
-      "name": "VTMS: Virtual Teachers Management System",
-      "short": "VTMS",
-      "status": "My idea · Piloting December 2026",
-      "org": "Swashodhan Trust · Teach from World programme",
-      "problem": "Rural schools in Telangana have 590 smart classrooms but not enough subject teachers. Volunteers abroad want to help, but everything ran on spreadsheets and phone calls, and classes were missed because of time-zone mix-ups.",
+      "id": "emr-modules",
+      "name": "Hospital EMR modules (OpenEMR)",
+      "short": "EMR modules",
+      "status": "Built in 4 weeks · Running on Google Cloud",
+      "org": "Swashodhan Trust hospital · OpenEMR 8 add-on modules",
+      "problem": "The Trust's hospital uses OpenEMR, an open-source EMR built around American practice. Reception, nurses and doctors needed a guided visit flow, Indian clinical rules and medicines, and case sheets patients can read in their own language, without changing OpenEMR itself.",
       "built": [
-        "Teacher, school and Trust admin dashboards",
-        "A matching engine that ranks teachers on a 100-point score by subject, language, time slot, day, class level and weekly capacity",
-        "Automatic time-zone handling: 9:30 pm in Los Angeles shows as 10:00 am the next morning in India",
-        "Email and in-app reminders 1 day and 1 hour before every class",
-        "Class check-ins, attendance and student feedback",
-        "Role-based access, encrypted settings and an audit log of every change"
+        "Visit Steps: a step bar for reception and nurses that lights up the next button in green, and a \"Waiting for you\" list for each doctor",
+        "Clinical Forms: tap-based nurse questionnaires in four languages, with blood pressure graded by separate rules for children",
+        "AI SOAP assistant: drafts the visit note from vitals, nurse answers and clinical pictures, including dental X-rays, using de-identified data only. The doctor reviews and saves",
+        "Prescriptions print in English; the case sheet prints in Telugu, Hindi or Marathi",
+        "Clinic Operations: specialty boards, health camps, reports and a de-identified research export",
+        "Integrated a teleconsultation module built by IIT Hyderabad students, so a village nurse can video-call a remote doctor"
       ],
-      "result": "69 automated tests. Pilot starts December 2026.",
-      "stack": ["React 19", "Vite", "Tailwind CSS", "Node.js", "Express", "MongoDB Atlas", "Cloudinary", "Nodemailer", "Vercel", "Render"],
-      "visual": "vtms",
+      "result": "Upgraded in 4 weeks with no changes to OpenEMR core. Tested on OpenEMR 8.0.0.3 and 8.4, deployed on Google Cloud Platform, and changes reach the server only through reviewed pull requests.",
+      "stack": [
+        "PHP",
+        "JavaScript",
+        "OpenEMR 8",
+        "AI API (de-identified data)",
+        "Google Cloud Platform",
+        "GitHub pull requests"
+      ],
+      "visual": "emr",
       "gallery": [],
       "source": "Private (organisation project)"
     },
@@ -107,14 +163,75 @@
         "Clear rules: 10 minutes counts as used, 120–180 minute targets, and missing data is never counted as zero"
       ],
       "result": "Idea to online pilot in 4 weeks. 12 tested releases, 80+ automated tests.",
-      "stack": ["Node.js", "PostgreSQL (Neon)", "Android (Kotlin)", "SQLite", "Render", "Excel reports", "Claude Code"],
+      "stack": [
+        "Node.js",
+        "PostgreSQL (Neon)",
+        "Android (Kotlin)",
+        "SQLite",
+        "Render",
+        "Excel reports",
+        "Claude Code"
+      ],
       "visual": "image",
       "image": "/assets/projects/dcm-slide-6.png",
-      "gallery": ["/assets/projects/dcm-slide-11.png", "/assets/projects/dcm-slide-7.png"],
+      "gallery": [
+        "/assets/projects/dcm-slide-11.png",
+        "/assets/projects/dcm-slide-7.png"
+      ],
+      "source": "Private (organisation project)"
+    },
+    {
+      "id": "vtms",
+      "name": "VTMS: Virtual Teachers Management System",
+      "short": "VTMS",
+      "status": "My idea · Piloting December 2026",
+      "org": "Swashodhan Trust · Teach from World programme",
+      "problem": "Rural schools in Telangana have 590 smart classrooms but not enough subject teachers. Volunteers abroad want to help, but everything ran on spreadsheets and phone calls, and classes were missed because of time-zone mix-ups.",
+      "built": [
+        "Teacher, school and Trust admin dashboards",
+        "A matching engine that ranks teachers on a 100-point score by subject, language, time slot, day, class level and weekly capacity",
+        "Automatic time-zone handling: 9:30 pm in Los Angeles shows as 10:00 am the next morning in India",
+        "Email and in-app reminders 1 day and 1 hour before every class",
+        "Class check-ins, attendance and student feedback",
+        "Role-based access, encrypted settings and an audit log of every change"
+      ],
+      "result": "85 automated backend tests, all passing. Pilot starts December 2026.",
+      "stack": [
+        "React 19",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "MongoDB Atlas",
+        "Cloudinary",
+        "Nodemailer",
+        "Vercel",
+        "Render"
+      ],
+      "visual": "vtms",
+      "gallery": [],
       "source": "Private (organisation project)"
     }
   ],
   "projects": [
+    {
+      "id": "7",
+      "name": "MERN Interview Prep with AI coach",
+      "summary": "500+ prioritised interview questions, mock interviews and an AI coach that scores your answers.",
+      "image": "/assets/projects/interview-prep.png",
+      "url": "/project/7",
+      "demo": "https://mern-interview-prep-chi.vercel.app",
+      "desc": "A free site I built to help developers prepare for MERN interviews. It has 500+ prioritised questions across JavaScript, React, Node/Express, MongoDB, SQL and Git/Docker/GCP, timed mock interviews, in-browser JavaScript and SQL playgrounds with tests, and a Gemini-powered coach that scores your answers. Built with React 19, TypeScript, Vite, Tailwind and shadcn/ui, and deployed on Vercel.",
+      "githubLink": "https://github.com/0xv1n4y/mern-interview-prep",
+      "technologies": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Gemini API"
+      ]
+    },
     {
       "id": "1",
       "name": "TaskFlow",
@@ -124,7 +241,32 @@
       "demo": "https://task-flow-client-roan.vercel.app",
       "desc": "A full-stack task management and productivity app. Users create and manage tasks and get analytics on their work patterns: completion heatmaps, weekly productivity charts, category breakdowns and streak tracking. The React and Redux Toolkit frontend uses optimistic updates with automatic rollback when an API call fails, and Recharts for the dashboards. The Node.js, Express and MongoDB backend uses Clerk authentication, rate limiting, Helmet security headers, CORS restrictions and compound indexes. Frontend on Vercel, backend on Render.",
       "githubLink": "https://github.com/0xv1n4y",
-      "technologies": ["React.js", "Redux Toolkit", "Tailwind CSS", "Node.js", "Express", "MongoDB", "Clerk", "Recharts"]
+      "technologies": [
+        "React.js",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "Clerk",
+        "Recharts"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Crypto World",
+      "summary": "Live cryptocurrency prices in rupees and dollars, with charts and sign-in.",
+      "image": "/assets/projects/crypto-world.png",
+      "url": "/project/5",
+      "demo": "https://0xv1n4y.github.io/crypto-world/",
+      "desc": "Fetches live cryptocurrency prices in rupees and US dollars from the CoinGecko API, showing rank and profit or loss, with Chart.js graphs. Firebase handles sign-in for a personalised experience.",
+      "githubLink": "https://github.com/0xv1n4y/crypto-world",
+      "technologies": [
+        "React.js",
+        "Chart.js",
+        "Firebase",
+        "CoinGecko API"
+      ]
     },
     {
       "id": "2",
@@ -135,7 +277,31 @@
       "demo": "https://chat-client-orcin.vercel.app/auth",
       "desc": "A real-time chat app with one-on-one and group conversations. Group admins manage members and settings, and users see live typing indicators. Socket.io handles real-time events, Node.js and Express serve the APIs, and MongoDB stores users and chat history. JWT authentication secures sessions, and CORS is restricted to approved origins. The React frontend is styled with SCSS and works across mobile, tablet and desktop.",
       "githubLink": "https://github.com/0xv1n4y/Realtime-Chat-Application",
-      "technologies": ["React.js", "Socket.io", "Node.js", "Express", "MongoDB", "JWT", "SCSS"]
+      "technologies": [
+        "React.js",
+        "Socket.io",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JWT",
+        "SCSS"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Swashodhan Trust Website",
+      "summary": "The Trust's official website: CMS-driven pages, online donations and multilingual content.",
+      "image": "/assets/projects/swashodhan.png",
+      "url": "/project/8",
+      "demo": "https://www.swashodhan.ngo",
+      "desc": "I designed, built and deployed the official website for Swashodhan Trust in two months with Wix Studio. CMS collections power the Projects, Activities and village updates without manual page creation, and custom Velo JavaScript adds dynamic rendering. It includes a payment gateway for online donations, multilingual support, SEO metadata and responsive layouts.",
+      "githubLink": "",
+      "technologies": [
+        "Wix Studio",
+        "Velo (JavaScript)",
+        "CMS",
+        "SEO"
+      ]
     },
     {
       "id": "6",
@@ -146,40 +312,32 @@
       "demo": "https://clinicial-trails-client.vercel.app/",
       "desc": "A full-stack system for submitting and managing regulatory and academic clinical trial applications. Long forms are split into sub-forms with drawer navigation, combined on the client and stored across several tables. Users can submit, edit, delete, view and download applications as PDFs. Built with React and Mantine UI on the frontend, and Node.js and Express REST APIs on the backend.",
       "githubLink": "https://github.com/0xv1n4y/Clinicial-Trails-Client",
-      "technologies": ["React.js", "Mantine UI", "Node.js", "Express", "MongoDB", "PDF generation"]
+      "technologies": [
+        "React.js",
+        "Mantine UI",
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "PDF generation"
+      ]
     },
     {
-      "id": "4",
-      "name": "HTML Text Editor",
-      "summary": "Rich-text editor that turns formatted messages into HTML with a live preview.",
-      "image": "/assets/projects/TextEditor.png",
-      "url": "/project/4",
-      "demo": "https://html-texteditor-mu.vercel.app/",
-      "desc": "A live HTML message editor built with React and React-Quill. Users format text with bold, colours and highlights, and the editor generates the matching HTML and shows it instantly in a live preview pane.",
-      "githubLink": "https://github.com/0xv1n4y/HTML-Texteditor",
-      "technologies": ["React.js", "React-Quill", "SASS", "Material-UI"]
-    },
-    {
-      "id": "5",
-      "name": "Crypto Tracker",
-      "summary": "Live cryptocurrency prices in rupees and dollars, with charts and sign-in.",
-      "image": "/assets/projects/crypto-world.png",
-      "url": "/project/5",
-      "demo": "https://0xv1n4y.github.io/crypto-world/",
-      "desc": "Fetches live cryptocurrency prices in rupees and US dollars from the CoinGecko API, showing rank and profit or loss, with Chart.js graphs. Firebase handles sign-in for a personalised experience.",
-      "githubLink": "https://github.com/0xv1n4y/crypto-world",
-      "technologies": ["React.js", "Chart.js", "Firebase", "CoinGecko API"]
-    },
-    {
-      "id": "3",
-      "name": "Clothing Storefront",
-      "summary": "Responsive e-commerce interface for browsing clothing products.",
-      "image": "/assets/projects/ecommers.png",
-      "url": "/project/3",
+      "id": "9",
+      "name": "Grocery Store",
+      "summary": "Full-stack grocery e-commerce with category filters, sign-in and Stripe payments.",
+      "image": "",
+      "url": "/project/9",
       "demo": "",
-      "desc": "A UI-focused e-commerce storefront for clothing, built with React, CSS and Material-UI. Multiple pages let users browse and explore products with a clean, responsive layout.",
-      "githubLink": "https://github.com/0xv1n4y/dcCompars",
-      "technologies": ["React.js", "CSS", "Material-UI"]
+      "desc": "A full-stack online grocery store built at Snowa Technologies. Next.js handles server-side rendering, Redux manages state, and Material-UI with SCSS gives a responsive interface. Node.js APIs and MongoDB run the backend. Users filter products by category, sign up and log in with cookie-based sessions, and pay securely through Stripe.",
+      "githubLink": "https://github.com/0xv1n4y/Grocery-Store",
+      "technologies": [
+        "Next.js",
+        "Redux",
+        "Material-UI",
+        "Node.js",
+        "MongoDB",
+        "Stripe"
+      ]
     }
   ],
   "links": {

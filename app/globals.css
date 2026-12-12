@@ -111,6 +111,8 @@ button, input, textarea { font: inherit; color: inherit; }
 .vtms-visual .vv-request b { color: var(--marigold); }
 .vv-match { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; padding: 12px 14px; border-radius: 10px; background: rgba(242,241,234,.06); margin-bottom: 8px; }
 .vv-match.top { background: rgba(244,178,62,.16); outline: 1px solid rgba(244,178,62,.5); }
+.vv-match.go { background: rgba(74,190,120,.18); outline: 1px solid rgba(74,190,120,.6); }
+.vv-match.go .vv-score { color: #5fd08e; }
 .vv-name { font-weight: 700; }
 .vv-score { font-family: var(--font-display); font-size: 22px; font-weight: 700; color: var(--marigold); }
 .vv-meta { grid-column: 1 / -1; font-family: var(--font-mono); font-size: 11.5px; color: var(--chalk-dim); }
@@ -146,6 +148,7 @@ button, input, textarea { font: inherit; color: inherit; }
 .work-card:hover { transform: translateY(-3px); box-shadow: 0 16px 34px rgba(21,33,29,.1); }
 .work-card .thumb { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #eef1ec; border-bottom: 1px solid var(--line); }
 .work-card .thumb img { object-fit: cover; object-position: top left; }
+.work-card .thumb .thumb-text { position: absolute; inset: 0; display: grid; place-items: center; padding: 16px; text-align: center; font-family: var(--font-display); font-size: 22px; font-weight: 700; color: var(--chalk); background: var(--board); }
 .work-body { display: flex; flex: 1; flex-direction: column; gap: 10px; padding: 18px 18px 20px; }
 .work-body h3 { margin: 0; font-family: var(--font-display); font-size: 20px; }
 .work-body p { margin: 0; color: var(--ink-soft); font-size: 15px; }

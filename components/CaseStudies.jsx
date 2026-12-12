@@ -4,8 +4,10 @@ import { FiArrowRight, FiLock } from "react-icons/fi";
 import data from "../data/data.json";
 import Reveal from "./Reveal";
 import VtmsVisual from "./VtmsVisual";
+import EmrVisual from "./EmrVisual";
 
 export function CaseMedia({ study }) {
+  if (study.visual === "emr") return <><EmrVisual /><p className="caption">How Visit Steps guides a patient from reception to the doctor.</p></>;
   if (study.visual === "vtms") return <><VtmsVisual /><p className="caption">How a school request becomes a ranked list of volunteer teachers.</p></>;
   return <><div className="shot"><Image src={study.image} alt={`${study.short}: system overview slide`} width={1100} height={619} /></div><p className="caption">The three parts: classroom app, cloud server, Trust dashboard.</p></>;
 }
@@ -14,9 +16,9 @@ export default function CaseStudies() {
   return <section className="notebook" id="case-studies">
     <div className="shell">
       <Reveal className="notebook-head">
-        <p className="eyebrow">Case studies · my own ideas</p>
-        <h2 className="h2">Two problems I spotted, and what I built.</h2>
-        <p className="lede">Both started as questions from the field at Swashodhan Trust. I designed, built and tested each one end to end.</p>
+        <p className="eyebrow">Case studies · Swashodhan Trust</p>
+        <h2 className="h2">Three real problems, and what I built.</h2>
+        <p className="lede">Each one started with a problem in the Trust's hospital or classrooms. I designed, built and tested them end to end.</p>
       </Reveal>
       {data.caseStudies.map((study) => <Reveal key={study.id}><article className="case">
         <div>
